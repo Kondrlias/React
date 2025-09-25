@@ -1,8 +1,11 @@
-import { useCallback, useState, useMemo } from "react";
+import { useCallback, useMemo, useState } from "react";
 import "./App.css";
 import CounterButton from "./components/CounterButton";
 import ItemList from "./components/ItemList";
 import SearchInput from "./components/SearchInput";
+import withRenderTracker from "./components/withRenderTracker";
+
+const TrackerList = withRenderTracker(ItemList);
 
 function App() {
   const [count, setCount] = useState(0);
@@ -25,7 +28,7 @@ function App() {
       <h1>{count}</h1>
       <CounterButton count={count} onClick={onClick} />
       <SearchInput search={search} toSearch={toSearch} />
-      <ItemList array={items} search={search} />
+      <TrackerList array={items} search={search} />
     </>
   );
 }
