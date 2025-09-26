@@ -151,7 +151,7 @@ const RegistrationForm = () => {
 
       <Modal
         title="Данные о регистрации"
-        visible={isModalVisible}
+        open={isModalVisible}
         onOk={handleOk}
         onCancel={handleCancel}
       >
