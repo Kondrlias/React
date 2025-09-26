@@ -1,0 +1,34 @@
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.5); /* Полупрозрачный белый фон */
+  backdrop-filter: blur(10px); /* Размытие фона */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Тень для формы */
+}
+
+/* Стили для меток */
+label {
+  display: block;
+  text-align: left; /* Блочный элемент */
+  margin-bottom: 8px; /* Отступ снизу */
+  font-weight: bold; /* Жирный шрифт */
+  color: #555; /* Цвет метки */
+}
+
+/* Стили для полей ввода */
+input,
+.ant-picker {
+  width: 100%; /* Ширина 100% */ /* Внутренние отступы */
+  border: 1px solid #d9d9d9; /* Рамка поля */
+  border-radius: 4px; /* Закругленные углы */
+  font-size: 16px; /* Размер шрифта */
+}
+
+p {
+  color: red;
+  font-size: 8px;
+  text-align: left;
+}
